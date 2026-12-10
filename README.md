@@ -1,0 +1,36 @@
+# NIDS paper reproductions
+
+Reading notes and reproduction attempts for recent research papers on **network intrusion detection (NIDS)**. Every paper has its own repository with a structured analysis, a reproduction notebook and the results of running it. This repository is the index: it lists the papers and links to each repository.
+
+The papers are read for a research project on **trustworthy, open-world NIDS**: representations that stay stable across networks and datasets, calibrated detection of unknown (zero-day) attacks, and continual learning under drift.
+
+## Papers
+
+| Paper | DOI | In short | Repository | Status |
+|---|---|---|---|---|
+
+More papers are added here as their repositories are published.
+
+## What each paper repository contains
+
+| Folder or file | Content |
+|---|---|
+| `README.md` | Short introduction, the video walkthrough and the main results |
+| `docs/` | Twelve analysis notes: summary, motivation and novelty, related work, dataset and protocol, model and baselines, ablation, metrics and statistics, continual learning and drift, threat model, reproducibility and deployment, limitations and gaps, extension |
+| `notebooks/` | The reproduction notebook (`source/`) and the executed copy with its outputs (`executed/`) |
+| `outputs/`, `figures/` | Run configuration, comparison against the paper's numbers, tables and plots |
+| `assets/` | Images used by the README |
+
+## Status labels
+
+| Label | Meaning |
+|---|---|
+| Analysed | The paper was read and the analysis notes are published in its repository |
+| Reproduced | The reproduction notebook reached the paper's headline result |
+| Partly reproduced | Some results were reached, others were not |
+| Not reproduced | The notebook did not reach the headline result in the setting described in the repository |
+| Not run | There is no reproduction notebook yet |
+
+## Disclaimer
+
+These are independent, unofficial reproduction attempts, not affiliated with the authors of the papers. "Not reproduced" means the reported numbers were not reached with the public information and the setup described in the repository (hardware, seeds and scope are stated there). It is not a claim that a paper is wrong.
