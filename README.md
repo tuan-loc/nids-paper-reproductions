@@ -8,6 +8,7 @@ The papers are read for a research project on **trustworthy, open-world NIDS**: 
 
 | Paper | DOI | In short | Repository | Status |
 |---|---|---|---|---|
+| **Enhancing network security using knowledge graphs and large language models for explainable threat detection** (KLAGE)<br>Belcastro et al., *Future Generation Computer Systems*, 2026 | [10.1016/j.future.2025.108160](https://doi.org/10.1016/j.future.2025.108160) | Turns flow logs into knowledge graphs, classifies them with Graph-BERT, explains each decision with LIME and has GPT-4o write a threat report for an analyst. | [klage-reproduction-rt-iot2022](https://github.com/tuan-loc/klage-reproduction-rt-iot2022) | Not reproduced. Classification only, one seed, on CPU. |
 
 More papers are added here as their repositories are published.
 
